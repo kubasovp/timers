@@ -22,20 +22,20 @@ System notifications and basic history are planned.
 
 ## Run from source
 
-Timers uses Tauri, Vue, and TypeScript. Use the Node.js version specified in [.nvmrc](.nvmrc).
+Timers uses Tauri, Vue, and TypeScript. Use the Node.js version specified in [.nvmrc](.nvmrc) to start the browser-based development server.
 
 ```bash
 npm install
 npm run dev
 ```
 
-With the Rust toolchain and Tauri's system dependencies installed, run the desktop app:
+For native development, install Rust and Tauri's system dependencies. Then start the desktop app.
 
 ```bash
 npm run tauri:dev
 ```
 
-Run type checks, dependency checks, and unit tests:
+The check command runs type checks, dependency checks, and unit tests.
 
 ```bash
 npm run check
